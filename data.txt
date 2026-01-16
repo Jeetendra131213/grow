@@ -577,3 +577,4 @@ Commit #575 | Meme: Real programmers count from 0.
 Commit #576 | Meme: To understand recursion, you must first understand recursion.
 Commit #577 | Meme: To understand recursion, you must first understand recursion.
 Commit #578 | Meme: Real programmers count from 0.
+Commit #579 | Meme: Hide and seek champion since 1958: ';' in C/C++
