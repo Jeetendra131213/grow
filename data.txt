@@ -521,3 +521,4 @@ Commit #519 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beer
 Commit #520 | Meme: Real programmers count from 0.
 Commit #521 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
 Commit #522 | Meme: It's not a bug, it's an undocumented feature.
+Commit #523 | Meme: 99 little bugs in the code. Take one down, patch it around. 127 little bugs in the code.
