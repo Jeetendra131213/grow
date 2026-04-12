@@ -649,3 +649,4 @@ Commit #647 | Meme: It's not a bug, it's an undocumented feature.
 Commit #648 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #649 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #650 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #651 | Meme: Hide and seek champion since 1958: ';' in C/C++
