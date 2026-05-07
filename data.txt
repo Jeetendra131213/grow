@@ -345,3 +345,4 @@ Commit #343 | Meme: Software and cathedrals are much the same – first we build
 Commit #344 | Meme: A QA engineer walks into a bar. Orders a beer. Orders 0 beers. Orders 999999999 beers. Orders a lizard.
 Commit #345 | Meme: Works on my machine! ¯\_(ツ)_/¯
 Commit #346 | Meme: Real programmers count from 0.
+Commit #347 | Meme: To understand recursion, you must first understand recursion.
