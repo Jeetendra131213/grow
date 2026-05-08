@@ -303,3 +303,4 @@ Commit #301 | Meme: Deleting code is better than writing code.
 Commit #302 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #303 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #304 | Meme: Real programmers count from 0.
+Commit #305 | Meme: Works on my machine! ¯\_(ツ)_/¯
