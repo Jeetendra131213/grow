@@ -304,3 +304,4 @@ Commit #302 | Meme: A SQL query walks into a bar, walks up to two tables and ask
 Commit #303 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #304 | Meme: Real programmers count from 0.
 Commit #305 | Meme: Works on my machine! ¯\_(ツ)_/¯
+Commit #306 | Meme: git commit -m 'fixed stuff' (narrator: it was not fixed)
