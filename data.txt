@@ -73,3 +73,4 @@ Commit #71 | Meme: A SQL query walks into a bar, walks up to two tables and asks
 Commit #72 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
 Commit #73 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
 Commit #74 | Meme: A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'
+Commit #75 | Meme: There's no place like 127.0.0.1
