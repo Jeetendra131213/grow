@@ -42,3 +42,4 @@ Commit #40 | Meme: Deleting code is better than writing code.
 Commit #41 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #42 | Meme: It's not a bug, it's an undocumented feature.
 Commit #43 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #44 | Meme: Software and cathedrals are much the same – first we build them, then we pray.
