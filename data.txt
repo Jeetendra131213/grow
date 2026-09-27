@@ -293,3 +293,4 @@ Commit #291 | Meme: There's no place like 127.0.0.1
 Commit #292 | Meme: My code doesn't work, I have no idea why. My code works, I have no idea why.
 Commit #293 | Meme: Why do Java developers wear glasses? Because they don't C#.
 Commit #294 | Meme: Why do Java developers wear glasses? Because they don't C#.
+Commit #295 | Meme: Programming is 10% writing code and 90% understanding why it's not working.
